@@ -1,0 +1,27 @@
+.horaires-menu{
+	display: none;
+}
+
+.element-horaires h2{
+	width: 60%;
+	margin: auto;
+	margin-bottom: 5px;
+	background-color: #8376b6;
+	border-radius: 4px 4px 0 0;
+	font-size: 1.1em;
+	font-weight: normal;
+	color: #DAB1DA;
+	padding-top: 1px;
+	padding-bottom: 1px;
+	text-align: center;
+}
+
+.element-horaires h2:hover + p{
+	display: block;
+	width: 60%;
+	margin: auto;
+	background-color: #DAB1DA;
+	margin-top: -5px;
+	margin-bottom: 5px;
+	font-size: 1em;
+}
