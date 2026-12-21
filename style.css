@@ -16,6 +16,7 @@
 	padding-bottom: 1px;
 	text-align: center;
 }
+
 .element-horaires h2:hover + p{
 	display: block;
 	width: 60%;
@@ -25,14 +26,6 @@
 	margin-bottom: 5px;
 	padding-left: 1px;
 	font-size: 1em;
-}
-
-.container-personnage{
-	width: 20%;
-	height: 310px;
-	position: absolute;
-	top: 490px;
-	right: 90px;
 }
 
 .container-personnage:hover #personnage-livre{
