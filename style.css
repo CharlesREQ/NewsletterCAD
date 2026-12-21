@@ -16,7 +16,6 @@
 	padding-bottom: 1px;
 	text-align: center;
 }
-
 .element-horaires h2:hover + p{
 	display: block;
 	width: 60%;
@@ -28,44 +27,4 @@
 	font-size: 1em;
 }
 
-.container-personnage{
-	width: 20%;
-	height: 310px;
-	position: absolute;
-	top: 490px;
-	right: 90px;
-}
 
-.container-personnage:hover .personnage-livre{
-	display: none;
-}
-
-.container-personnage img{
-	position: absolute;
-	top: 80px;
-	width: 120%;
-}
-
-.container-image img{
-	position: absolute;
-	top: 0;
-	left: 120px;
-	width: 40%;
-	margin: auto;
-}
-
-.btn-contact{
-	position: absolute;
-	top: 190px;
-	left: 60px;
-	text-align: center;
-	background-color: #8376b6;
-	color: #DAB1DA;
-	font-family: "arial";
-	font-size: 1.1em;
-	padding: 10px;
-	border-radius: 10px;
-	border-right: 5px solid #7c70aa;
-	border-bottom: 5px solid #7c70aa;
-	text-decoration: none;
-}
