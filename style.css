@@ -65,7 +65,7 @@
 /* adaptation format téléphone */
 
 @media screen and (max-width: 1200px){
-	.container-personnage, #module-inscription, #panier-utilisateur{
+	.container-personnage, #module-inscription, .panier-utilisateur{
 		display: none;
 	}
 }
