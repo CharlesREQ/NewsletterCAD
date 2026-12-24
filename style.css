@@ -61,3 +61,11 @@
 	border-bottom: 5px solid #7c70aa;
 	text-decoration: none;
 }
+
+/* adaptation format téléphone */
+
+@media screen and (max-width: 1900px){
+	.container-personnage, #module-inscription{
+		display: none;
+	}
+}
