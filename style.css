@@ -68,4 +68,8 @@
 	.container-personnage, #module-inscription, .panier-utilisateur{
 		display: none;
 	}
+
+	#Tableau_01{
+		width: 100%;
+	}
 }
